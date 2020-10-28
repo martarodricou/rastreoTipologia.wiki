@@ -13,9 +13,13 @@ Si la consulta devuelve un error 404, indicando que la página no existe, pasare
 Al recopilar la información, no almacenamos todos los parámetros que devuelve la consulta. Únicamente guardamos los parámetros que nos resultan interesantes, que son los siguientes:
 
 •	temperaturaMediaMensual: La temperatura media que hizo en la ciudad en el mes correspondiente.
+
 •	temperaturaMediaMensual_maximas: La temperatura media de las máximas del mes.
+
 •	temperaturaMediaMensual_minimas: Temperatura media de las mínimas del mes.
+
 •	numDiasLLuvia: Número de días que ha llovido en el mes correspondiente.
+
 •	PrecipitaciónTotalMensual: Precipitación total en el mes correspondiente, medida en mm.
 
 Por último, una vez se ha recogido la información deseada, se escribe en un fichero con el nombre dataset-climatologia.csv.
