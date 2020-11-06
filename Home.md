@@ -1,6 +1,6 @@
 En este proyecto se extrae información de las estaciones meteorológicas de AEMET desde el año 2015 hasta la actualidad. Para la obtención de esta información, se hace uso de la API que dispone AEMET.
 
-El primer paso para obtener la información deseada, es la obtención de una APY key que nos permita obtener la información deseada a través de la API de AEMET. 
+El primer paso para obtener la información deseada, es la obtención de una API key que nos permita obtener la información deseada a través de la API de AEMET. 
 
 El primer paso es obtener el listado de las distintas estaciones de AEMET. Para ello, se realiza web scrapping en la página web de AEMET con el objetivo de obtener la ciudad y el código de estación de cada una de las estaciones meteorológicas. Disponer del código de estación, nos permitirá obtener información meteorológica a través de la API de Aemet.
 
