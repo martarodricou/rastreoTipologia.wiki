@@ -1,3 +1,5 @@
+Esta práctica ha sido realizada por Marta Rodríguez y Pedro Félez.
+
 En este proyecto se extrae información de las estaciones meteorológicas de AEMET desde el año 2015 hasta la actualidad. Para la obtención de esta información, se hace uso de la API que dispone AEMET.
 
 El primer paso para obtener la información deseada, es la obtención de una API key que nos permita obtener la información deseada a través de la API de AEMET. 
